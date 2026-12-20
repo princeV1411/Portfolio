@@ -1,16 +1,16 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio</title>
+    <title>Portfolio</title>
     <link rel="stylesheet" href="main.css">
 </head>
 <body>
     <div id="header">
         <div class="container">
             <nav >
-                <img src="images/logo.png" alt="" class="logo">
+                <div class="logo">Prince</div>
                 <ul id="sidemenu">
                     <li><a href="#header">Home</a></li>
                     <li><a href="#about">About</a></li>
@@ -25,13 +25,14 @@
              <div class="partation">
                 <div class="c1">
                     <div class="header-text">
-                        <p>UI/UX Designer</p>
-                        <h1>Hi, I'am <span>Prince</span><br>From India</h1>
+                        <h1>Hi, I'am <br><span>Prince</span> Vaishnav</h1>
+                        <p>Django & Python Developer</p>
+                        <button type="submit" class="btn btn2">Submit</button>
                     </div>
                 </div>
-
                 <div class="c2">
-                    <img src="images/users vector .png" alt="">
+                    <div class="pic"></div>
+                    <!-- <img src="images/about.jpg  " alt=""> -->
                 </div>
 
              </div>
@@ -40,45 +41,48 @@
     </div>
 
 <!-- ----------------------------about--------------------- -->
-
+<hr>
     <div id="about">
         <div class="container">
             <div class="row">
                 <div class="about-col-1">
-                    <img src="images/vector user young boy avatar_4827810.png">
-                </div>
-                <div class="about-col-2">
+                    <!-- <img src="images/vector user young boy avatar_4827810.png"> -->
                     <h1 class="sub-title">About Me</h1>
-                    <p>My self prince passionate about technology and continuous learning . Skilled in C, C++, HTML CSS and hands-on experience with  Linux  and Kali linux , i enjoy bulding projects and exploring new tools .
+                    <p>My self prince passionate about technology and continuous learning .
+                        Skilled in C, C++, HTML CSS and hands-on experience with  Linux  and Kali linux , 
+                        i enjoy bulding projects and exploring new tools .
                         I aim to grow as an IT professional and work on impactful , real-world soutions.
                     </p>
 
+                </div>
+                <div class="about-col-2">
+
                     <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+                        <!-- <p class="tab-links" onclick="opentab('skills')" >Skills</p> -->
                         <p class="tab-links" onclick="opentab('experience')" >Experience</p>
-                        <p class="tab-links" onclick="opentab('education')" >Education</p>
                     </div>  
 
-                    <div class="tab-contents active-tab" id="skills">
+                    <!-- <div class="tab-contents active-tab" id="skills">
                         <ul>
                             <li><span>Programming</span><br>C, C++, java and Full-stack</li>
                             <li><span>Operating System</span><br>Linux , Kali , Centos and Ubounto</li>
                             <li><span>Soft-Skills</span><br>Problem solving , Quick learner</li>
                         </ul>
-                    </div>
+                    </div> -->
 
                     <div class="tab-contents" id="experience">
                         <ul>
                             <li><span>2025 - current</span><br>Worked on academic and self-learning technical projects </li>
                             <li><span>2024 - 2025</span><br>Hands-on practice with linux and Networking tools</li>
-                            <li><span>2025 - corrent</span><br>learning daily </li>
+                            <!-- <li><span>2025 - corrent</span><br>learning daily </li> -->
                         </ul>
                     </div>
 
-                    <div class="tab-contents" id="education">
+                    <div class="tab-contents active-tab" id="education">
                         <ul>
-                            <li><span>2025</span><br>Learing Skills for youtube/books/articls </li>
-                            <li><span>2023</span><br>Bachelor of Computer Applications (BCA) - Pursuing  </li>
+                            <li><span>Aug 2024 - Jun 2027</span><br>Bachelor of Computer Applications (BCA)</li>
+                            <!-- <li><span>2025</span><br>Learing Skills for youtube/books/articls </li> -->
                             <li><span>2021-2023</span><br>12th (Science-maths) - Completed</li>
                         </ul>
                     </div>
@@ -87,43 +91,51 @@
             </div>
         </div>
     </div>
-
-    <!-- --------------------services---------------- -->
+<hr>
+    <!-- --------------------skills---------------- -->
 
     <div id="services">
         <div class="container">
-            <h1 class="sub-title">My Services</h1>
+            <h1 class="sub-title">Skillls & Abilities</h1>
             <div class="services-list">
                 <div>
-                    <h2>Web Design</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam quod hic sed nemo a magnam minus nam perferendis quos sequi id suscipit?</p>
-                    <a href="#">learn more</a>
+                    <div class="circle"></div>
+                    <h2>Python </h2>
+                    <!-- <li>Python, Django framework</li> -->
+                    <li>REST APIs</li>
+                    <!-- <li>Understanding of HTML, CSS and JavaScript.</li> -->
+                    <!-- <p>Python, Django framework, REST APIs, Django Models, Views, Templates, CURD Operations, ORM  </p> -->
+                    <!-- <a href="#">learn more</a> -->
                 </div>
 
                 <div>
-                    <h2>UI/UX Design</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam quod hic sed nemo a magnam minus nam perferendis quos sequi id suscipit?</p>
-                    <a href="#">learn more</a>
+                    <div class="circle"></div>
+                    <h2>Django</h2>
+                    <li>PostgreSQL</li>
+                    <li>MySQL</li>
+                    <!-- <a href="#">learn more</a> -->
                 </div>
 
                 <div>
-                    <h2>Programming</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam quod hic sed nemo a magnam minus nam perferendis quos sequi id suscipit?</p>
-                    <a href="#">learn more</a>
+                    <div class="circle"></div>
+                    <h2>Tools & Other</h2>
+                    <li>Github , Linux</li>
+                    <!-- <li>Basic Knowledge of Docker.</li> -->
+                    <!-- <a href="#">learn more</a> -->
                 </div>
 
             </div>
         </div>
     </div>
 
-    <!-- -------------------------Portfolio------------------- -->
+    <!-- -------------------project------Portfolio------------------- -->
 
     <div id="portfolio">
         <div class="container">
             <h1 class="sub-title">My Projects</h1>
             <div class="work-list">
                 <div class="work">
-                    <img src="images/java.jpg">
+                    <img src="images/new2.jpg">
                     <div class="layer">
                         <h3>Social Media </h3>
                         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet, ipsam.</p>
