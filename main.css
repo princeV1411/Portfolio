@@ -11,7 +11,9 @@ html{
 :root{
     --primary-color:#F25623;
     --seconary-color: #171717;
-    --body-color: #FFFBF4;
+    /* --body-color: #FFFBF4; */
+    --body-color: #FFF;
+
     --native-color: #4D4D4D;
 }
 body{
@@ -461,9 +463,16 @@ nav .anroidIc{
         flex-basis: 100%;
     }
 
+    .c1 .btn{
+        margin: 25px 0;
+        background-color: transparent;
+        border-color: black;
+    }
+
     .pic{
         width: 200px;
         height: 200px;
+        margin-top: 40px;
     }
     .header-text{
         margin-top: 30%;
@@ -523,10 +532,36 @@ nav .anroidIc{
         font-size: 16px;
         margin-right: 20px;
     }
+   
+    .services-list div{
+        width: 100%;
+        height: 200px;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        grid-gap: 0px ;
+        margin-top: 0px;
+    }
+/* -------------------project---------------- */
+    #portfolio{
+        padding: 20px 0;
+    }
+    .work-list{
+        height: 100%;
+        grid-gap: 40px ;
+        margin-top: 50px;
+    }
+    .work{
+        height: 250px;
+    }
+
+    .contact-right .btn{
+        margin: 10px;
+    }
+
     .contact-left,.contact-right{
         flex-basis: 100%;
     }
     .copyright{
         font-size: 14px;
+        margin: 0;
     }
 }
