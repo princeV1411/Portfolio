@@ -7,28 +7,30 @@
     <link rel="stylesheet" href="main.css">
 </head>
 <body>
+    <nav >
+        <div class="logo">Prince</div>
+        <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Service</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="anroidIc" onclick="closemenu()">X</i>    <!-- only for android screen icon -->
+        </ul>
+        <i class="anroidIc" onclick="openmenu()">=</i>        <!-- only for android screen icon -->
+    </nav>
     <div id="header">
         <div class="container">
-            <nav >
-                <div class="logo">Prince</div>
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Service</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="anroidIc" onclick="closemenu()">X</i>    <!-- only for android screen icon -->
-                </ul>
-                <i class="anroidIc" onclick="openmenu()">=</i>        <!-- only for android screen icon -->
-            </nav>
             <!-- only for android screen icon -->
              <div class="partation">
                 <div class="c1">
                     <div class="header-text">
                         <h1>Hi, I'am <br><span>Prince</span> Vaishnav</h1>
-                        <p>Django & Python Developer</p>
+                        <!-- <p>Django & Python Developer</p> -->
+                        <p>Building practical web applications and backend solutions with python ,Django and PostgreSQL</p>
                     </div>
                     <button type="submit" class="btn">Resume</button>
+                    <!-- <button type="submit" class="btn">Resume</button> -->
                 </div>
                 <div class="c2">
                     <div class="pic"></div>
@@ -98,30 +100,41 @@
         <div class="container">
             <h1 class="sub-title">Skillls & Abilities</h1>
             <div class="services-list">
+                <!-- <div>
+                    <div class="sub-box">
+                        <div class="circle"></div>
+                        <h2>Programming</h2>
+                    </div>
+                    <p>Python, C++</p>
+                </div> -->
                 <div>
-                    <div class="circle"></div>
-                    <h2>Python </h2>
-                    <!-- <li>Python, Django framework</li> -->
-                    <li>REST APIs</li>
-                    <!-- <li>Understanding of HTML, CSS and JavaScript.</li> -->
-                    <!-- <p>Python, Django framework, REST APIs, Django Models, Views, Templates, CURD Operations, ORM  </p> -->
-                    <!-- <a href="#">learn more</a> -->
+                    <div class="circle">
+                    </div>
+                    <h2>Programming</h2>
+                     <p>Python, C++, OOPs concepts</p>
                 </div>
 
                 <div>
                     <div class="circle"></div>
-                    <h2>Django</h2>
-                    <li>PostgreSQL</li>
-                    <li>MySQL</li>
-                    <!-- <a href="#">learn more</a> -->
+                    <h2>Backend</h2>
+                    <p>Django framework, Models, REST APIs, ORMs</p>
                 </div>
 
+                <div>
+                    <div class="circle"></div>
+                    <h2>Frontend</h2>
+                     <p>Understanding of HTML, CSS and JavaScript.</p>
+                </div>
+
+                 <div>
+                    <div class="circle"></div>
+                    <h2>Database</h2>
+                    <p>PostgreSQL , MySQL</p>
+                </div>
                 <div>
                     <div class="circle"></div>
                     <h2>Tools & Other</h2>
-                    <li>Github , Linux</li>
-                    <!-- <li>Basic Knowledge of Docker.</li> -->
-                    <!-- <a href="#">learn more</a> -->
+                    <p>Github, Linux, Basic of Docker</p>
                 </div>
 
             </div>
@@ -213,7 +226,7 @@
     </script>
 
     <script>
-          var sidemen = document.getElementById("sidemenu");
+        var sidemen = document.getElementById("sidemenu");
         function openmenu(){
             sidemen.style.right="0";
         }
