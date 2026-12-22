@@ -670,13 +670,18 @@ nav .anroidIc{
     #portfolio{
         padding: 20px 0;
     }
+    #portfolio .container{
+        padding: 36px;
+    }
     .work-list{
         height: fit-content;
+        flex-wrap: wrap;
         /* grid-gap: 40px ; */
         /* margin-top: 50px; */
     }
     .work{
         height: 300px;
+        margin-top: 26px;
         
     }
 
