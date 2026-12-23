@@ -109,13 +109,6 @@
         <div class="container">
             <h1 class="sub-title">Skillls & Abilities</h1>
             <div class="services-list">
-                <!-- <div>
-                    <div class="sub-box">
-                        <div class="circle"></div>
-                        <h2>Programming</h2>
-                    </div>
-                    <p>Python, C++</p>
-                </div> -->
                 <div>
                     <div class="circle">
                     </div>
@@ -160,9 +153,9 @@
                     <div class="project-img">
                         <!-- <img src="images/prince.png" > -->
                     </div>
-                    <h3>Automatic Cheque printing software</h3>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
-                    <a href="#">View project</a>
+                    <h3 class="hpa">Automatic Cheque printing software</h3>
+                    <p class="hpa">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                    <a class="hpa" href="#">View project</a>
                     <div class="layer">
                         <h3>Social Media </h3>
                         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet, ipsam.</p>
@@ -174,9 +167,9 @@
                     <div class="project-img">
                         <!-- <img src="images/prince.png" > -->
                     </div>
-                    <h3>Automatic Cheque printing software</h3>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
-                    <a href="#">View project</a>
+                    <h3 class="hpa">Automatic Cheque printing software</h3>
+                    <p class="hpa">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                    <a class="hpa" href="#">View project</a>
                     <div class="layer">
                         <h3>Social Media </h3>
                         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet, ipsam.</p>
@@ -188,7 +181,7 @@
                      <div class="project-img">
                         <img src="" >
                     </div>
-                    <h3>Django web Application</h3>
+                    <h3 class="hpa">Django web Application</h3>
 
                     <div class="layer">
                         <h3>Social Media </h3>
@@ -200,7 +193,7 @@
                     <div class="project-img">
                         <img src="" >
                     </div>
-                    <h3>Django web Application</h3>
+                    <h3 class="hpa">Django web Application</h3>
                 
                     <div class="layer">
                         <h3>Social Media </h3>
@@ -220,14 +213,18 @@
         <div class="row">
             <div class="contact-left">
                 <h1 class="sub-title">Contact Me</h1>
-                <p><img src="" alt=" "> princevaishnav323@gmail.com</p>
-                <p><i>icon</i>94600-47248</p>
-                <div class="social-icons">
-                    <a href="#"><i>@</i></a>
-                    <a href="#"><i>@</i></a>
-                    <a href="#"><i>@</i></a>
-                    <a href="#"><i>@</i></a>
+                <div class="group">
+                    <p> <div class="contact-ic"></div> princevaishnav323@gmail.com</p>
                 </div>
+                <div class="group">
+                    <p> <div class="contact-ic"></div> 94600-47248</p>
+                </div>
+                    <!-- <div class="social-icons">
+                        <a href="#"><i>@</i></a>
+                        <a href="#"><i>@</i></a>
+                        <a href="#"><i>@</i></a>
+                        <a href="#"><i>@</i></a>
+                    </div> -->
                 <a href="src/download cv .txt"  download class="btn btn2" >Download CV</a>
             </div>
             <div class="contact-right">
@@ -245,41 +242,6 @@
     </div>
 </div>
 
-
-    <script>
-        var tablinks = document.getElementsByClassName("tab-links");
-        var tabcontents = document.getElementsByClassName("tab-contents");
-        
-        function opentab(tabname){
-            for(tablink of tablinks){
-                tablink.classList.remove("active-link");
-            }
-            for(tabcontent of tabcontents){
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-        }
-    </script>
-
-    <script>
-        var sidemen = document.getElementById("sidemenu");
-        function openmenu(){
-            sidemen.style.right="0";
-        }
-        function closemenu(){
-            sidemen.style.right="-200px";
-        }
-
-        const urls= [
-            'images/icons/code.png',
-            'images/icons/github.png',
-            'images/icons/linkedin.png'
-        ];
-        
-        
-
-
-    </script>
+<script src="logic.js"></script>
 </body>
 </html>
