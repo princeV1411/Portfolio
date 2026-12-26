@@ -69,6 +69,32 @@ for (let i = 0; i < contact_ic_urls.length; i++) {
 
 
 
-    
+// ---------------- onclick functions---------------
+
+const linkedin = document.querySelector(".linkedin");
+linkedin.addEventListener("click",function() {
+    window.open("https://www.linkedin.com/in/princev1411/");
+    console.log("linkedin");
+});
 
 
+const git = document.querySelector(".git");
+git.addEventListener("click",function() {
+    window.open("https://github.com/");
+    console.log("git");
+});
+
+
+const gmail = document.querySelector(".gmail");
+gmail.addEventListener("click",function() {
+    window.open("https://www.linkedin.com/in/princev1411/");
+    console.log("gmail");
+});
+
+
+const allButton = document.querySelectorAll("button");
+allButton.forEach(function(btn){
+    btn.addEventListener("click",function() {
+        alert("button file not available \nAction perform successfully");
+    });
+});
